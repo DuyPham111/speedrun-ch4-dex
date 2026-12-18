@@ -1,3 +1,24 @@
+# SpeedRun Ethereum · Challenge 4: Build a DEX
+
+| Mục | Link |
+|---|---|
+| Trạng thái trên SpeedRun Ethereum | **ACCEPTED** (19/12/2026) |
+| App trên Vercel (mạng Sepolia) | https://challenge-4-lovat.vercel.app |
+| Contract `DEX` trên Sepolia (đã verify, địa chỉ đã nộp) | https://sepolia.etherscan.io/address/0x7a788442fa0735e6dd1564610593ac09c016919b |
+| Contract `Balloons` (BAL) trên Sepolia (đã verify) | https://sepolia.etherscan.io/address/0xfbd5d4b3a78bce339f44855a76817dc831b2f248 |
+
+Code bài làm: [`packages/hardhat/contracts/DEX.sol`](packages/hardhat/contracts/DEX.sol)
+
+Kết quả `yarn test` (12 passing):
+
+![yarn test](docs/ch4-yarn-test.png)
+
+Trạng thái bài nộp trên SpeedRun Ethereum:
+
+![submission accepted](docs/ch4-submission-accepted.png)
+
+---
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
